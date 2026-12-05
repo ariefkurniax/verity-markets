@@ -25,6 +25,7 @@ community prediction markets viable for the first time.
 - **Program:** [`4EmQwgxJ6rFFmbEsYXqhq59rKquyhUCEhduX3sohs9hS`](https://explorer.solana.com/address/4EmQwgxJ6rFFmbEsYXqhq59rKquyhUCEhduX3sohs9hS?cluster=devnet)
 - **Deploy tx:** [`4sz8RvTbBvi3NdnggXGXY3DiFvNodcHSgYh9YCb6U1zguZbMzMKjqUFFqq1Ud73qqvf8nj2WBeHgfPiXRp7KJZQ7`](https://explorer.solana.com/tx/4sz8RvTbBvi3NdnggXGXY3DiFvNodcHSgYh9YCb6U1zguZbMzMKjqUFFqq1Ud73qqvf8nj2WBeHgfPiXRp7KJZQ7?cluster=devnet)
 - **Live demo:** https://ariefkurniax.github.io/verity-markets/
+- **Demo video (47s):** https://github.com/ariefkurniax/verity-markets/releases/tag/v1.0.0
 
 ### End-to-end proof (devnet)
 
