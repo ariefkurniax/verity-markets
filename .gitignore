@@ -1,0 +1,15 @@
+node_modules/
+.keys/
+program/target/
+program/verity_markets-keypair.json
+app/dist/
+app/.env
+*.log
+.DS_Store
+hidden_files/
+GOAL.md
+agent_notes/
+briefs/
+crons/
+files/
+references/

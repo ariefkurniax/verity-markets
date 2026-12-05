@@ -1,0 +1,19 @@
+[package]
+name = "verity-markets"
+version = "0.1.0"
+edition = "2021"
+description = "Verity Markets: binary prediction markets with evidence-backed optimistic resolution on Solana"
+
+[lib]
+name = "verity_markets"
+crate-type = ["cdylib", "lib"]
+
+[dependencies]
+solana-program = "4.1.0"
+solana-system-interface = { version = "3.3.0", features = ["bincode"] }
+
+[profile.release]
+overflow-checks = true
+lto = true
+codegen-units = 1
+opt-level = "s"
